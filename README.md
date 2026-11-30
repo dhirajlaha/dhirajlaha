@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=180&section=header&text=Dhiraj%20Laha&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Engineer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=180&section=header&text=Dhiraj%20Laha&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20and%20Full-Stack%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Dhiraj Laha" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=7C3AED&center=true&vCenter=true&width=620&lines=Building+agentic+AI+assistants;RAG+pipelines+on+Azure;FastAPI+%2B+React+full-stack+apps;Currently+building+Agent+Arena+%F0%9F%8E%B2" alt="Typing SVG" />
@@ -67,7 +67,7 @@
 
 <img src="https://streak-stats.demolab.com?user=dhirajlaha&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dhirajlaha&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://ghchart.rshah.org/7c3aed/dhirajlaha" width="100%" alt="Contribution chart" />
 
 </div>
 
